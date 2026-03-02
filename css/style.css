@@ -111,7 +111,7 @@ a:hover {
 .logo {
     width: 170px;
     height: 100%;
-    background-image: url(images/logo1.jpg);
+    background-image: url(../images/logo1.jpg);
     background-size: cover;
     background-position: center;
     border-radius: 15px;
@@ -326,7 +326,7 @@ main {
 
 .content {
     height: 80vh;
-    background-image: url(images/background2.jpg);
+    background-image: url(../images/background2.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -541,35 +541,35 @@ main {
 }
 
 .Trending .contentT .sec .imageT1 {
-    background-image: url(images/trend1.jpg);
+    background-image: url(../images/trend1.jpg);
 }
 
 .Trending .contentT .sec .imageT .rotate1 {
-    background-image: url(images/rotate1.jpg);
+    background-image: url(../images/rotate1.jpg);
 }
 
 .Trending .contentT .sec .imageT2 {
-    background-image: url(images/trend2.jpg);
+    background-image: url(../images/trend2.jpg);
 }
 
 .Trending .contentT .sec .imageT .rotate2 {
-    background-image: url(images/rotate2.jpg);
+    background-image: url(../images/rotate2.jpg);
 }
 
 .Trending .contentT .sec .imageT3 {
-    background-image: url(images/trend3.jpg);
+    background-image: url(../images/trend3.jpg);
 }
 
 .Trending .contentT .sec .imageT .rotate3 {
-    background-image: url(images/rotate3.jpg);
+    background-image: url(../images/rotate3.jpg);
 }
 
 .Trending .contentT .sec .imageT4 {
-    background-image: url(images/trend4.jpg);
+    background-image: url(../images/trend4.jpg);
 }
 
 .Trending .contentT .sec .imageT .rotate4 {
-    background-image: url(images/rotate4.jpg);
+    background-image: url(../images/rotate4.jpg);
 }
 
 .Trending .contentT .sec .imageT .rotate {
@@ -811,25 +811,25 @@ main {
 }
 
 .like .contentT .sec .imageT1 {
-    background-image: url(images/like1.jpg);
+    background-image: url(../images/like1.jpg);
 }
 
 .like .contentT .sec .imageT2 {
-    background-image: url(images/like2.jpg);
+    background-image: url(../images/like2.jpg);
 }
 
 .like .contentT .sec .imageT3 {
-    background-image: url(images/like3.jpg);
+    background-image: url(../images/like3.jpg);
 }
 
 .like .contentT .sec .imageT4 {
-    background-image: url(images/like4.jpg);
+    background-image: url(../images/like4.jpg);
 }
 
 .like .contentT .sec .imageT .translate {
     width: 100%;
     height: 100%;
-    background-image: url(images/sale.jpg);
+    background-image: url(../images/sale.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
